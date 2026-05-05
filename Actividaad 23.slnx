@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ejercicio 1/Ejercicio 1.vcxproj" />
+  <Project Path="ejercicio 10/ejercicio 10.vcxproj" />
+  <Project Path="ejercicio 11/ejercicio 11.vcxproj" />
+  <Project Path="ejercicio 12/ejercicio 12.vcxproj" />
+  <Project Path="ejercicio 13/ejercicio 13.vcxproj" />
+  <Project Path="ejercicio 14/ejercicio 14.vcxproj" />
+  <Project Path="ejercicio 2/ejercicio 2.vcxproj" />
+  <Project Path="ejercicio 3/ejercicio 3.vcxproj" />
+  <Project Path="ejercicio 4/ejercicio 4.vcxproj" />
+  <Project Path="ejercicio 5/ejercicio 5.vcxproj" />
+  <Project Path="ejercicio 6/ejercicio 6.vcxproj" />
+  <Project Path="ejercicio 7/ejercicio 7.vcxproj" />
+  <Project Path="ejercicio 8/ejercicio 8.vcxproj" />
+  <Project Path="ejercicio 9/ejercicio 9.vcxproj" />
+</Solution>

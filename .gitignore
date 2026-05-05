@@ -1,0 +1,6 @@
+.vs/
+ipch/
+*.ipch
+Debug/
+Release/
+x64/
